@@ -18,13 +18,13 @@
 | Status | Complete |
 | Author | Taofeek Salami |
 | Date Created | 2026-10-15 |
-| Last Updated | 2026-10-25 |
+| Last Updated | 2026-12-22 |
 
 ---
 
 # Business Context
 
-Cookie Cats is a mobile puzzle game. According to the Kaggle dataset description, players progress through levels and meet gates at set points, where they must wait or make an in-app purchase before continuing. Where the first gate sits determines how much of the game a player sees before the first forced pause.
+Cookie Cats is a mobile puzzle game. According to the DataCamp project the data comes from, players progress through levels and meet gates at set points, where they must wait or make an in-app purchase before continuing. Where the first gate sits determines how much of the game a player sees before the first forced pause.
 
 The team ran an A/B test in which some players met the first gate at level 30, the existing position, and others at level 40. This project analyses that test to support the decision on where the first gate should be.
 
@@ -145,17 +145,17 @@ Let Δ = 7-day retention for gate_40 minus 7-day retention for gate_30, with a 9
 
 # Expected Deliverables
 
-- [ ] README
-- [ ] Executive summary
-- [ ] Technical documentation (phase documents in `docs/`)
-- [ ] SQL scripts
-- [ ] Python notebooks
-- [ ] Tableau dashboard
-- [ ] Presentation notes
+- [x] README
+- [x] Executive summary
+- [x] Technical documentation (phase documents in `docs/`)
+- [x] SQL scripts
+- [x] Python notebooks
+- [x] Tableau dashboard
+- [x] Presentation notes
 - [x] Data dictionary
 - [x] Cleaning log
-- [ ] Assumption register
-- [ ] Project glossary
+- [x] Assumption register
+- [x] Project glossary
 
 ---
 
@@ -163,7 +163,7 @@ Let Δ = 7-day retention for gate_40 minus 7-day retention for gate_30, with a 9
 
 | Dataset | Source | Publisher/uploader | Refresh Frequency | Status |
 |----------|--------|--------------------|-------------------|--------|
-| Cookie Cats A/B test | Kaggle: `yufengsui/mobile-games-ab-testing`. The listing states the data comes from DataCamp project 184 (https://www.datacamp.com/projects/184) | Kaggle uploader: yufengsui. The original owner of the underlying data is not stated | Not specified on the listing. Treated as a single download, identified by its checksum | Licence checked: listed as Unknown. Download in progress |
+| Cookie Cats A/B test | Kaggle: `yufengsui/mobile-games-ab-testing`. The listing states the data comes from DataCamp project 184 (https://www.datacamp.com/projects/184) | Kaggle uploader: yufengsui. The original owner of the underlying data is not stated | Not specified on the listing. Treated as a single download, identified by its checksum | Licence checked: listed as Unknown. Downloaded 2026-10-16 |
 
 ---
 
@@ -296,7 +296,7 @@ Confirmed in Phase 1:
 
 Not verifiable from the data (documentation-based only):
 
-- What a gate does (wait or pay), from the Kaggle description
+- What a gate does (wait or pay), from the DataCamp project
 - Whether the records represent players who installed the game during the test
 - The 14-day window for game rounds
 
