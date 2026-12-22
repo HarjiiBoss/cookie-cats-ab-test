@@ -14,7 +14,7 @@ Players assigned to the version with the gate at level 40 had lower 7-day retent
 
 ## Background
 
-Cookie Cats is a mobile puzzle game in which, according to the dataset description, players encounter gates at certain levels and must wait or make an in-app purchase to continue. In a test, 44,700 players were assigned to a version with the first gate at level 30 and 45,489 to a version with it at level 40. The question was whether moving the gate changes player retention, measured mainly by whether players came back to play 7 days after installing the game.
+Cookie Cats is a mobile puzzle game in which, according to the DataCamp project the data comes from, players encounter gates at certain levels and must wait or make an in-app purchase to continue. In a test, 44,700 players were assigned to a version with the first gate at level 30 and 45,489 to a version with it at level 40. The question was whether moving the gate changes player retention, measured mainly by whether players came back to play 7 days after installing the game.
 
 ---
 
@@ -41,8 +41,8 @@ If the difference is caused by the gate position, keeping the gate at level 30 r
 
 ## Risks and Limitations
 
-- **Assignment.** The dataset description does not explain how players were assigned to the two versions. A sample ratio test raised no alert under the threshold set for it (p = 0.009, against an alert level of 0.001), although a split of 50.4% at level 40 would be considered unusual at the conventional 5% level. The test cannot show that assignment was random, and reading the difference as caused by the gate depends on it.
-- **Size of the effect.** The observed difference (0.8 percentage points) is close to the smallest difference this test was designed to detect with 90% probability (0.85 points). Estimates near that limit tend to overstate the true effect, so the full range of 0.3 to 1.3 points is a safer summary than the single figure.
+- **Assignment.** The Kaggle listing does not explain how players were assigned to the two versions. The DataCamp project the data comes from says assignment was random, but the data cannot confirm it. A sample ratio test raised no alert under the threshold set for it (p = 0.009, against an alert level of 0.001), although a split of 50.4% at level 40 would be considered unusual at the conventional 5% level. The test cannot show that assignment was random, and reading the difference as caused by the gate depends on it.
+- **Size of the effect.** The observed difference (0.8 percentage points) is close to the smallest difference a sample of this size could detect with 90% probability (0.85 points). Estimates near that limit tend to overstate the true effect, so the full range of 0.3 to 1.3 points is a safer summary than the single figure.
 - **Practical significance.** The difference is statistically significant, but whether it is large enough to matter commercially has not been established. The decision rule used zero as its threshold.
 - **Missing information.** The data does not show which players reached the gate, what players spent, or retention beyond day 7.
 - **Data source.** This is a public teaching dataset, so the findings illustrate the method and are not evidence about the current game.

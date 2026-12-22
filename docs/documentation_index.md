@@ -8,22 +8,22 @@
 
 | Document | Purpose | Status | Last Updated |
 |----------|---------|--------|--------------|
-| PROJECT_INFO.md | Project planning and scoping | ☑ Complete | 2026-10-25 |
-| README.md | Project overview and public documentation | ☑ Complete | 2026-10-25 |
+| PROJECT_INFO.md | Project planning and scoping | ☑ Complete | 2026-12-22 |
+| README.md | Project overview and public documentation | ☑ Complete | 2026-12-22 |
 | data_dictionary.md | Variable definitions and metadata | ☑ Complete | 2026-10-20 |
 | project_glossary.md | Business and technical terminology | ☑ Complete | 2026-10-21 |
-| assumption_register.md | Analytical assumptions | ☑ Complete (reviewed before publication) | 2026-10-25 |
+| assumption_register.md | Analytical assumptions | ☑ Complete (reviewed before publication) | 2026-12-22 |
 | cleaning_log.md | Data cleaning decisions | ☑ Complete | 2026-10-20 |
 | security_notes.md | Security and data handling | ☑ Complete (history scanned before publication) | 2026-10-25 |
 | tableau_blueprint.md | Dashboard planning | ☑ Complete | 2026-10-25 |
 | phase_00_setup.md | Phase 0 documentation | ☑ Complete | 2026-10-16 |
 | phase_01_data_preparation.md | Phase 1 documentation | ☑ Complete | 2026-10-20 |
-| phase_02_business_analysis.md | Phase 2 documentation | ☑ Complete | 2026-10-20 |
+| phase_02_business_analysis.md | Phase 2 documentation | ☑ Complete | 2026-12-22 |
 | phase_03_method_selection.md | Phase 3 documentation | ☑ Complete | 2026-10-21 |
-| phase_04_advanced_analysis.md | Phase 4 documentation | ☑ Complete | 2026-10-21 |
+| phase_04_advanced_analysis.md | Phase 4 documentation | ☑ Complete | 2026-12-22 |
 | phase_05_reporting.md | Phase 5 documentation | ☑ Complete | 2026-10-25 |
-| executive_summary.md | Executive summary | ☑ Complete | 2026-10-25 |
-| presentation_notes.md | Presentation planning | ☑ Complete | 2026-10-25 |
+| executive_summary.md | Executive summary | ☑ Complete | 2026-12-22 |
+| presentation_notes.md | Presentation planning | ☑ Complete | 2026-12-22 |
 | published_surfaces.md | Every place the findings appear outside the repository (moved from the README) | ☑ Complete | 2026-10-30 |
 
 ---
