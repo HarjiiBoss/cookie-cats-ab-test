@@ -24,6 +24,7 @@
 | phase_05_reporting.md | Phase 5 documentation | ☑ Complete | 2026-10-25 |
 | executive_summary.md | Executive summary | ☑ Complete | 2026-12-22 |
 | presentation_notes.md | Presentation planning | ☑ Complete | 2026-12-22 |
+| cookie_cats_slides.pdf | Slides for the product team | ☑ Complete | 2026-12-23 |
 | published_surfaces.md | Every place the findings appear outside the repository (moved from the README) | ☑ Complete | 2026-10-30 |
 
 ---
@@ -64,6 +65,7 @@ Phase 5
     │
     ├── executive_summary.md
     ├── presentation_notes.md
+    ├── cookie_cats_slides.pdf
     ├── tableau_blueprint.md
     └── phase_05_reporting.md
 ```

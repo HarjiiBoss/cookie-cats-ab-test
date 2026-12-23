@@ -20,7 +20,7 @@ Analysis of a mobile game A/B test to decide where the first progression gate sh
 - Reading the difference as caused by the gate depends on random assignment, which the data cannot confirm. The sample ratio test raised no alert (p = 0.009 against an alert level of 0.001).
 - The data has no revenue or purchase information, so the commercial value of the difference is not estimated.
 
-**Dashboard:** [Tableau Public](https://public.tableau.com/views/CookieCats-ShouldtheFirstGateStayatLevel30/CookieCatsShouldtheFirstGateStayatLevel30) · **Full summary:** [docs/executive_summary.md](docs/executive_summary.md)
+**Dashboard:** [Tableau Public](https://public.tableau.com/views/CookieCats-ShouldtheFirstGateStayatLevel30/CookieCatsShouldtheFirstGateStayatLevel30) · **Full summary:** [docs/executive_summary.md](docs/executive_summary.md) · **Slides:** [docs/cookie_cats_slides.pdf](docs/cookie_cats_slides.pdf)
 
 ![Cookie Cats dashboard](assets/dashboard.png)
 
@@ -143,6 +143,7 @@ cookie-cats-ab-test/
 | [docs/phase_04_advanced_analysis.md](docs/phase_04_advanced_analysis.md) | Phase 4 record: test results, decision and validity notes |
 | [docs/executive_summary.md](docs/executive_summary.md) | Recommendation and findings for decision-makers |
 | [docs/presentation_notes.md](docs/presentation_notes.md) | Three-minute dashboard walk-through and prepared answers to likely questions |
+| [docs/cookie_cats_slides.pdf](docs/cookie_cats_slides.pdf) | The slides for a product team: keep or move the gate, how sure we are, and what to measure next |
 | [docs/tableau_blueprint.md](docs/tableau_blueprint.md) | Dashboard plan, design system and validation |
 | [docs/data_dictionary.md](docs/data_dictionary.md) | Definition of every column |
 | [docs/cleaning_log.md](docs/cleaning_log.md) | Every change between the raw and clean tables |
